@@ -26,6 +26,7 @@ On a straight, the engine pushes the car forwards and drag pushes it backwards. 
 | Lesson | Question | Code |
 |---|---|---|
 | [1: Drag](notes/lesson-1-drag.md) | How hard does the air push back? | [`lesson1_drag.py`](lesson1_drag.py) |
+| [2: Top speed](notes/lesson-2-top-speed.md) | What sets the top speed? | [`lesson2_top_speed.py`](lesson2_top_speed.py) |
 
 ## Results
 
